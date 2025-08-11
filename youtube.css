@@ -1,0 +1,51 @@
+body{
+    font-family: Roboto;
+}
+.thumbnail{
+    width: 300px;
+}
+.tittle{
+    font-weight: 500;
+}
+/* div.video-preview{
+    width: 300px;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 15px;
+} */
+/* .down{
+    display: inline-block;
+} */
+.thu-pic{
+    display: inline-block;
+    width: 46px;
+    vertical-align: top;
+}
+.texts{
+    display: inline-block;
+    width: 250px;
+    /* vertical-align: top; */
+}
+.img-1{
+    border-radius: 60px;
+    width: 40px ;
+}
+
+p{
+    margin-top: 0px;
+    line-height: 20px;
+}
+.video-stats,
+.video-auth{
+    display: block;
+    font-size: 12px;
+    margin-bottom: 0px;
+}
+.inp{
+    display: block;
+}
+.grid-view{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
